@@ -17,6 +17,21 @@ Dentro do EventHandler temos a lógica que envolve eventos estáticos do jogo, c
 ## StoryDirector
 Por fim, aqui temos a direção do jogo, cuidando da ordem em que as mensagens serão enviadas e o funcionamento de como a história progride considerando as respostas das mensagens e demais condições.
 
-# BaseApp
+# UI
 Agora, precisamos aprofundar no funcionamento da UI, pois a maior parte das nossa aplicações, com pequenas exceções (como o APP de mensagens) precisando acessar nós em outras partes, estarão totalmente dispostas dentro da UI.
 
+O nó UI possui:
+- Tela inicial do celular
+- Aplicativo genérico onde qualquer aplicativo vai ser renderizado
+- Tela de visualização de notificações
+- Tela de fim do dia
+
+Para criação do aplicativo vamos precisar alterar ativamente os dois primeiros itens e fazer uma breve comunicação com o sistema de notificações (caso nosso aplicativo tenha que apresentar notificações push).
+
+O passo a passo que seguiremos durante essa criação é:
+1. Criar botão na tela inicial do celular
+2. Criar tela específica do nosso aplicativo
+3. Conectar tela específica do nosso aplicativo específico ao aplicativo base, `BaseApp.tscn`
+4. Se necessário, conectar sistema de notificações
+
+Aqui vale ressaltar a forma como faremos toda essa comunicação entre telas, o princípio que adotaremos é o padrão de projetos mais comum para programação em Godot, "Signal up, call down", isto é, nenhum nó tem consciência de nós pais, irmãos e avôs (acima e ao lado na hierarquia), mas tem total conhecimento de nós filhos. Isso é feito para evitar que nossas implementações se tornem fortemente acopladas, ao utilizarmos sinais sempre que nos referimos a um nó acima, permitimos que o nó sinalizante seja movido para outra parte do jogo sem perder sua funcionalidade.
