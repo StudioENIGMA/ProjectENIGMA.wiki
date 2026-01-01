@@ -47,8 +47,6 @@ Para realizarmos a conexão de um nó presente na área principal do celular pre
 
 <img width="1349" height="635" alt="image" src="https://github.com/user-attachments/assets/76011e91-c240-436f-ab62-1d9fbd81dfeb" />
 
-PS: Alternativamente, aqui poderíamos emitir o sinal diretamente de DesktopUI para BaseApp, visto que são irmãos, então o sinal poderia ser absorvido por BaseApp.
-
 Podemos ver que isso se torna verboso, visto que precisamos emitir um sinal e propagá-lo até o ancestral comum, o que por vezes passará por diversos nós. Porém, existe uma forma de evitar isso, o meio mais comum utilizado é um [EventBus](https://www.reddit.com/r/godot/comments/1cw7eb8/pros_and_cons_of_eventbus_pattern/).
 
 Nesse texto não abordaremos em profundidade a implementação de um EventBus, mas, em essência, a facilidade permitida pelo EventBus vem acompanhado do risco de se quebrar a responsabilidade única de cada script, por permitir que qualquer script acione eventos globais que não deveriam ser globais. Por esse motivo, por ora, optamos por seguir com um padrão de projeto que não se utiliza de um EventBus, mas sim da versão verbosa de "Signal up, call down", o que facilita na padronização de código escrito por todos trabalhando no projeto.
