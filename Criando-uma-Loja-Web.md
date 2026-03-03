@@ -58,3 +58,13 @@ inicialmente adicionamos novas variáveis nos modelos `browser_app_*_cart` e `br
 <img width="693" height="144" alt="image" src="https://github.com/user-attachments/assets/62ddf5d6-b95a-4642-8fa9-038254585b47" />
 
 ***
+
+Agora adicionamos esses blocos na função `_ready` referentes aos novos `browser_app_*_cart` e `browser_app_*_shop` criados
+
+<img width="747" height="184" alt="image" src="https://github.com/user-attachments/assets/e1e1a3a4-afbe-4604-a592-f508b2b4253e" />
+
+***
+
+Então adicionamos no dicionário `app_map` da função `_get_app_by_enum` as ligações entre os enums criados no passo 2 e as variáveis de instância `browser_app_*_cart` e `browser_app_*_shop`
+
+<img width="589" height="50" alt="image" src="https://github.com/user-attachments/assets/1239a566-1d84-4e9d-b3f5-f8e3ce3b5bee" />
