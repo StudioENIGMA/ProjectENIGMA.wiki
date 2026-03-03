@@ -44,7 +44,7 @@ Adicionar os nomes referentes aos novos valores do enum em `GameData.apps_name`
 <img width="478" height="94" alt="image" src="https://github.com/user-attachments/assets/426c9a07-29ed-4a4c-9b10-3c10da645995" />
 
 ## Passo 3: Editar Valor Exportável da Cena
-Vamos alterar o campo `shopping_cart_enum` na nova cena criada `*_shop.tscn` com o valor de `GameData.App.BROWSER*CART` criado no passo anterior
+Vamos alterar o campo `shopping_cart_enum` na nova cena criada `*_shop.tscn` com o valor de `GameData.App.BROWSER*CART` criado no [passo anterior](#passo_2_adições_no_singleton_gamedata)
 
 <img width="279" height="37" alt="image" src="https://github.com/user-attachments/assets/a22900f1-c530-405d-9e36-f8f37515c32c" />
 
@@ -55,6 +55,7 @@ Agora é preciso adicionar nesse bloco match dos scripts `res://scripts/apps/bro
 
 ## Passo 5: Adicionar Cenas no `BaseApp`
 inicialmente adicionamos novas variáveis nos modelos `browser_app_*_cart` e `browser_app_*_shop` carregando as cenas criadas no passo 1
+
 <img width="693" height="144" alt="image" src="https://github.com/user-attachments/assets/62ddf5d6-b95a-4642-8fa9-038254585b47" />
 
 ***
