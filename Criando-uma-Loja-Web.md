@@ -65,6 +65,13 @@ Agora adicionamos esses blocos na função `_ready` referentes aos novos `browse
 
 ***
 
-Então adicionamos no dicionário `app_map` da função `_get_app_by_enum` as ligações entre os enums criados no passo 2 e as variáveis de instância `browser_app_*_cart` e `browser_app_*_shop`
+Então adicionamos no dicionário `app_map` da função `_get_app_by_enum` as ligações entre os valores do enum criados no passo 2 e as variáveis de instância `browser_app_*_cart` e `browser_app_*_shop`
 
 <img width="589" height="50" alt="image" src="https://github.com/user-attachments/assets/1239a566-1d84-4e9d-b3f5-f8e3ce3b5bee" />
+
+***
+
+Logo depois, adicionamos no dicionário `main_app_map` da função `_get_main_app_by_enum` as ligações entre os valores do enum criados no passo 2 e o valor `GameData.App.BROWSER`
+
+<img width="552" height="46" alt="image" src="https://github.com/user-attachments/assets/d45ce0a9-cf41-49f8-9b7b-44fb38496d04" />
+
