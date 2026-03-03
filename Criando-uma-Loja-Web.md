@@ -20,5 +20,33 @@ Agora é preciso alterar as cores de fundo, as logos png e as cores do `Quantity
 
 ***
 
-## Passo 2: Editar Scripts dos Itens
-Agora é preciso alterar algumas coisa nos scripts `res://scripts/apps/browser/shop-site/shop_item.gd` e `res://scripts/apps/browser/shop-site/shop_item_line.gd`
+Então vamos alterar a Cor de fundo do `FinishButton` em `*_cart.tscn`
+
+<img width="892" height="133" alt="image" src="https://github.com/user-attachments/assets/fdb629be-260a-4bc8-9af8-f0f45ab324c1" />
+<img width="892" height="133" alt="image" src="https://github.com/user-attachments/assets/5508b3c4-bcd3-45dc-847d-a515147b3d79" />
+
+## Passo 2: Adições no singleton `GameData`
+
+Primeiro vamos adicionar novos valores para o enum `GameData.App` com formato `BROWSER*SHOP` E `BROWSER*CART`
+
+<img width="225" height="94" alt="image" src="https://github.com/user-attachments/assets/46afacdb-66c5-42c3-ae75-97671f5442b8" />
+
+***
+
+Então adicionar o nome e o enum de carrinho `BROWSER*CART` referentes ao novo valor enum `BROWSER*SHOP` em `GameData.shops_names` `GameData.cart_enum_to_shop_enum`
+
+<img width="554" height="220" alt="image" src="https://github.com/user-attachments/assets/52b4f5b9-8ad7-4483-af60-4abaaab978db" />
+
+***
+
+Adicionar os nomes referentes aos novos valores do enum em `GameData.apps_name`
+
+<img width="478" height="94" alt="image" src="https://github.com/user-attachments/assets/426c9a07-29ed-4a4c-9b10-3c10da645995" />
+
+
+## Passo 3: Editar Scripts dos Itens
+Agora é preciso adicionar nesse bloco match dos scripts `res://scripts/apps/browser/shop-site/shop_item.gd` e `res://scripts/apps/browser/shop-site/shop_item_line.gd` as cores HEX para o fundo da `ItemQuantityLabel` e do botão `FinishButton`
+
+<img width="415" height="226" alt="image" src="https://github.com/user-attachments/assets/ab909356-56e7-4bba-898a-a15a22e374a8" />
+
+
