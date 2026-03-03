@@ -44,7 +44,7 @@ Adicionar os nomes referentes aos novos valores do enum em `GameData.apps_name`
 <img width="478" height="94" alt="image" src="https://github.com/user-attachments/assets/426c9a07-29ed-4a4c-9b10-3c10da645995" />
 
 ## Passo 3: Editar Valor Exportável da Cena
-Vamos alterar o campo `shopping_cart_enum` na nova cena criada `*_shop.tscn` com o valor de `GameData.App.BROWSER*CART` criado no [passo anterior](#passo-2-adicoes-no-singleton-gamedata)
+Vamos alterar o campo `shopping_cart_enum` na nova cena criada `*_shop.tscn` com o valor de `GameData.App.BROWSER*CART` criado no [passo anterior](#passo-2-adi%C3%A7%C3%B5es-no-singleton-gamedata)
 
 <img width="279" height="37" alt="image" src="https://github.com/user-attachments/assets/a22900f1-c530-405d-9e36-f8f37515c32c" />
 
