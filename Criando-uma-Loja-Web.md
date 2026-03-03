@@ -66,19 +66,19 @@ Agora adicionamos esses blocos na função `_ready` referentes aos novos `browse
 
 ***
 
-Então adicionamos no dicionário `app_map` da função `_get_app_by_enum` as ligações entre os valores do enum criados no passo 2 e as variáveis de instância `browser_app_*_cart` e `browser_app_*_shop`
+Então adicionamos no dicionário `app_map` da função `_get_app_by_enum` as ligações entre os valores do enum criados no [passo 2](#passo-2-adi%C3%A7%C3%B5es-no-singleton-gamedata) e as variáveis de instância `browser_app_*_cart` e `browser_app_*_shop`
 
 <img width="589" height="50" alt="image" src="https://github.com/user-attachments/assets/1239a566-1d84-4e9d-b3f5-f8e3ce3b5bee" />
 
 ***
 
-Logo depois, adicionamos no dicionário `main_app_map` da função `_get_main_app_by_enum` as ligações entre os valores do enum criados no passo 2 e o valor `GameData.App.BROWSER`
+Logo depois, adicionamos no dicionário `main_app_map` da função `_get_main_app_by_enum` as ligações entre os valores do enum criados no [passo 2](#passo-2-adi%C3%A7%C3%B5es-no-singleton-gamedata) e o valor `GameData.App.BROWSER`
 
 <img width="552" height="46" alt="image" src="https://github.com/user-attachments/assets/d45ce0a9-cf41-49f8-9b7b-44fb38496d04" />
 
 ## Passo 7: Alterar enum `BrowserDirector`
 
-Agora iremos adicionar no dicionário `app_to_site_type` de `res://scripts/utils/browser_director.gd` um relação do valor do enum `BROSWER*SHOP` criado no passo 2 com o tipo de site `SiteType.SHOP`
+Agora iremos adicionar no dicionário `app_to_site_type` de `res://scripts/utils/browser_director.gd` um relação do valor do enum `BROSWER*SHOP` criado no [passo 2](#passo-2-adi%C3%A7%C3%B5es-no-singleton-gamedata) com o tipo de site `SiteType.SHOP`
 
 <img width="502" height="55" alt="image" src="https://github.com/user-attachments/assets/6d360b79-1d9d-4d99-9a36-a689282c74bf" />
 
@@ -88,7 +88,7 @@ Então vamos adicionar a loja e seus itens no arquivo json `res://data/browser/s
 <img width="1513" height="202" alt="image" src="https://github.com/user-attachments/assets/c22b81d6-d5a4-4754-abdd-e932746a39f0" />
 
 ## Passo 9: Adicionar campo em `ShopsDirector`
-Nesse passo, vamos adicionar no dicionário `enum_to_string` do código `res://scripts/utils/shops_director.gd` uma relação entre o valor do enum `BROSWER*SHOP` criado no passo 2, e o nome usado no json no passo 8 para indicar a nova loja criada
+Nesse passo, vamos adicionar no dicionário `enum_to_string` do código `res://scripts/utils/shops_director.gd` uma relação entre o valor do enum `BROSWER*SHOP` criado no [passo ](#passo-2-adi%C3%A7%C3%B5es-no-singleton-gamedata), e o nome usado no json no [passo 8](#passo_8_adicionar_nova_loja_no_arquivo_json) para indicar a nova loja criada
 
 <img width="535" height="98" alt="image" src="https://github.com/user-attachments/assets/7a3a0546-6ba7-42f0-8031-5e45b9617d13" />
 
