@@ -75,3 +75,13 @@ Logo depois, adicionamos no dicionário `main_app_map` da função `_get_main_ap
 
 <img width="552" height="46" alt="image" src="https://github.com/user-attachments/assets/d45ce0a9-cf41-49f8-9b7b-44fb38496d04" />
 
+## Passo 7: Alterar enum `BrowserDirector`
+
+Agora iremos adicionar no dicionário `app_to_site_type` de `res://scripts/utils/browser_director.gd` um relação do valor do enum `BROSWER*SHOP` criado no passo 2 com o tipo de site `SiteType.SHOP`
+
+<img width="502" height="55" alt="image" src="https://github.com/user-attachments/assets/6d360b79-1d9d-4d99-9a36-a689282c74bf" />
+
+## Passo 8: Adicionar nova loja no arquivo JSON
+
+Então vamos adicionar a loja e seus itens no arquivo json `res://data/browser/shops_items.json`
+<img width="1513" height="202" alt="image" src="https://github.com/user-attachments/assets/c22b81d6-d5a4-4754-abdd-e932746a39f0" />
