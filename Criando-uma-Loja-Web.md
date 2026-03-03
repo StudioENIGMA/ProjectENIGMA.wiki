@@ -85,3 +85,10 @@ Agora iremos adicionar no dicionário `app_to_site_type` de `res://scripts/utils
 
 Então vamos adicionar a loja e seus itens no arquivo json `res://data/browser/shops_items.json`
 <img width="1513" height="202" alt="image" src="https://github.com/user-attachments/assets/c22b81d6-d5a4-4754-abdd-e932746a39f0" />
+
+## Passo 9: Adicionar campo em `ShopsDirector`
+Nesse passo, vamos adicionar no dicionário `enum_to_string` do código `res://scripts/utils/shops_director.gd` uma relação entre o valor do enum `BROSWER*SHOP` criado no passo 2, e o nome usado no json no passo 8 para indicar a nova loja criada
+
+<img width="535" height="98" alt="image" src="https://github.com/user-attachments/assets/7a3a0546-6ba7-42f0-8031-5e45b9617d13" />
+
+
