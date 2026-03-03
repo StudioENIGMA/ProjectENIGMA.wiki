@@ -54,7 +54,7 @@ Agora é preciso adicionar nesse bloco match dos scripts `res://scripts/apps/bro
 <img width="415" height="226" alt="image" src="https://github.com/user-attachments/assets/ab909356-56e7-4bba-898a-a15a22e374a8" />
 
 ## Passo 5: Adicionar Cenas no `BaseApp`
-inicialmente adicionamos novas variáveis nos modelos `browser_app_*_cart` e `browser_app_*_shop` carregando as cenas criadas no passo 1
+inicialmente adicionamos novas variáveis nos modelos `browser_app_*_cart` e `browser_app_*_shop` carregando as cenas criadas no [passo 1](#passo-1-novas-cenas)
 
 <img width="693" height="144" alt="image" src="https://github.com/user-attachments/assets/62ddf5d6-b95a-4642-8fa9-038254585b47" />
 
