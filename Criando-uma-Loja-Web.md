@@ -43,8 +43,12 @@ Adicionar os nomes referentes aos novos valores do enum em `GameData.apps_name`
 
 <img width="478" height="94" alt="image" src="https://github.com/user-attachments/assets/426c9a07-29ed-4a4c-9b10-3c10da645995" />
 
+## Passo 3: Editar Valor Exportável da Cena
+Vamos alterar o campo `shopping_cart_enum` na nova cena criada `*_shop.tscn` com o valor de `GameData.App.BROWSER*CART` criado no passo anterior
 
-## Passo 3: Editar Scripts dos Itens
+<img width="279" height="37" alt="image" src="https://github.com/user-attachments/assets/a22900f1-c530-405d-9e36-f8f37515c32c" />
+
+## Passo 4: Editar Scripts dos Itens
 Agora é preciso adicionar nesse bloco match dos scripts `res://scripts/apps/browser/shop-site/shop_item.gd` e `res://scripts/apps/browser/shop-site/shop_item_line.gd` as cores HEX para o fundo da `ItemQuantityLabel` e do botão `FinishButton`
 
 <img width="415" height="226" alt="image" src="https://github.com/user-attachments/assets/ab909356-56e7-4bba-898a-a15a22e374a8" />
